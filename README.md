@@ -19,7 +19,7 @@ Open a disposable photo first. Check the filename and folder above the form.
 * **Review edits** changes the selected file after confirmation and keeps a timestamped backup in its folder. Other metadata can remain. Keep backups private. The two format suggestions are random on opening. Clear both to keep the existing settings.
 * **View all tags** displays ExifTool's saved values. Check the exported file before sharing. For a second look use `exiftool -a -u -G1 "your-export.jpeg"`.
 
-Use YYYY:MM:DD HH:MM:SS for dates and decimal GPS coordinates with negatives for south or west. Clear both coordinates together.
+Use `YYYY:MM:DD HH:MM:SS` for dates. GPS coordinates are optional. Enter decimal coordinates using negative values for south or west, or leave both fields blank to omit GPS coordinates. Clear both fields together to remove existing coordinates.
 
 ## Privacy boundaries
 
