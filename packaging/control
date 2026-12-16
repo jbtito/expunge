@@ -1,0 +1,10 @@
+Package: expunge
+Version: 1.0.0~rc1
+Architecture: all
+Section: graphics
+Priority: optional
+Maintainer: Blue Investigator <jbtito@users.noreply.github.com>
+Depends: python3 (>= 3.10), python3-tk, libimage-exiftool-perl, libjpeg-turbo-progs, xdg-utils
+Description: Offline editor for JPEG and PNG metadata
+ Inspect and change photo tags, save edits with a backup or export
+ a separate copy with selected metadata removed or replaced.

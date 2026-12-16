@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dist/
+*.jpg
+*.jpeg
+*.png
+*.bak
+*~

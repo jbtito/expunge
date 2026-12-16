@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=exPunge Metadata Editor
+Comment=Inspect, edit and remove JPEG and PNG metadata offline
+Exec=/usr/bin/expunge
+Icon=expunge
+Terminal=false
+Categories=Graphics;Photography;
+StartupWMClass=ExPunge
