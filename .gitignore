@@ -6,3 +6,4 @@ dist/
 *.png
 *.bak
 *~
+!docs/expunge.png

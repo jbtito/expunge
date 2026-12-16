@@ -2,6 +2,8 @@
 
 Edit JPEG and PNG tags offline on Linux. The editor uses Tk, ExifTool and jpegtran locally. It does not upload photos. Version 1.0.0-rc1 is a release candidate for testing on Kali and Debian.
 
+![exPunge showing sample camera, date and GPS tags with Wipe Only and Wipe & Replace controls](docs/expunge.png)
+
 ## Install the package
 
 From the folder containing the download, run `sudo apt install ./expunge_1.0.0~rc1_all.deb`. APT may need the internet to fetch dependencies. Run `/usr/bin/expunge` or search Applications for exPunge. Remove with `sudo apt remove expunge`.
